@@ -1,0 +1,5 @@
+git config --global user.name "mangolike12"
+git config --global user.email "mangolikemango@naver.com"
+git config --list
+
+git clone https://github.com/mangolike12@gwnu.ac.kr/test
